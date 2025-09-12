@@ -5,6 +5,8 @@ function App() {
 
   return (
     <>
+      <h1>Quadratic Equation Solver</h1>
+
       <div className="darkcontainer" >
         <QuadraticSolver />
       </div>

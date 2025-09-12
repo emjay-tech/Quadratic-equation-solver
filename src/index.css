@@ -15,36 +15,17 @@
 
 .darkcontainer{
   color: #f4f5f7;
-  text-align: centre;
   padding: 10px;
   background: #31353b;  /* Dark background */
   border-radius: 12px;
-  width: 600px;
   margin: 50px auto;
   box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+  max-width: 800px;
 }
 
 .result{
   color: rgb(203, 255, 203);
   font-size: medium;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
 }
 
 h1 {
